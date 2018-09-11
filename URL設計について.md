@@ -1,3 +1,5 @@
+| path | meaning |
+| ---- | ---- |
 | / | top page |
 | /scores/:id | edited score page |
 | /scores/new | initial score page |
