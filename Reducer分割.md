@@ -1,0 +1,10 @@
+- score: username, comment, bpm, offset, speed, notes, states, videoId, isLoading, error
+- youtube: player, currentTime
+- sizes: player, editor, palette
+- player: isAutoMode
+- editor: note, division, clipboard
+- slider: isChanging
+- keyword: (string)
+- scores: currentPage, lastPage, data, isLoading, error
+- tja-export: error, isProcessing
+- create: isLoading, errors, id
