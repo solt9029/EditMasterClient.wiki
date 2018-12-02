@@ -104,3 +104,54 @@ const scores = {
 };
 
 ```
+
+# Action
+
+```js
+
+let resetIDE;
+let resetPlayer;
+
+let setUsername;
+let setVideoId;
+let fetchSongle;
+let setBpm;
+let setOffset;
+let setSpeed;
+let setComment;
+
+let updateNotes;
+let addBar;
+let removeBar;
+
+let setSizes;
+
+let addEffect;
+let updateEffects;
+
+let startCreatingScore;
+let finishCreatingScore; // failure, success
+let createScore;
+
+let setKeyword;
+
+let setCurrentNote;
+let setCurrentDivision;
+
+let toggleMode;
+
+let setIsChangingSlider;
+
+let fetchScores;
+let startFetchingScores;
+let finishFetchingScores; // failure, success
+let resetScores;
+
+let fetchScore;
+let startFetchingScore;
+let finishFetchingScore; // failure, success
+
+let setYtPlayer;
+let setCurrentTime;
+
+```
