@@ -85,8 +85,8 @@ const player = {
 };
 
 const editor = {
-  note: 1,
-  division: 16,
+  currentNote: 1,
+  currentDivision: 16,
   clipboard: [],
 };
 
