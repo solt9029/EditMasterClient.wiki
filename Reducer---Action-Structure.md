@@ -27,15 +27,18 @@ const score = {
     errors: [],
   },
   notes: {
-    list: [],
+    list: [], // array of Note
     updatedCount: 0,
   },
-  states: {
-    list: [],
-    updatedCount: 0,
+  fetching: {
+    isLoading: false,
+    error: null,
   },
-  isLoading: false,
-  error: null,
+  creating: {
+    isLoading: false,
+    errors: null,
+    id: 0,
+  },
 };
 
 const effects = {
@@ -55,11 +58,6 @@ const effects = {
     list: [],
     updatedCount: 0,
   },
-};
-
-const songleLoad = {
-  isLoading: false,
-  error: null,
 };
 
 const youtube = {
@@ -101,19 +99,8 @@ const scores = {
   currentPage: 0,
   lastPage: 0,
   list: [],
-  isLoading: false,
+  isFetching: false,
   error: null,
-};
-
-const tjaExport = {
-  isExporting: false,
-  error: null,
-};
-
-const scoreCreate = {
-  isCreating: false,
-  errors: null,
-  id: 0,
 };
 
 ```
