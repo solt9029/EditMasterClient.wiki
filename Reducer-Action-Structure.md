@@ -27,7 +27,11 @@ const score = {
     errors: [],
   },
   notes: {
-    list: [], // array of Note
+    list: [],
+    updatedCount: 0,
+  },
+  states: {
+    list: [],
     updatedCount: 0,
   },
   fetching: {
@@ -140,7 +144,7 @@ let setCurrentDivision;
 
 let toggleMode;
 
-let setIsChangingSlider;
+let setIsSliderChanging;
 
 let fetchScores;
 let startFetchingScores;
