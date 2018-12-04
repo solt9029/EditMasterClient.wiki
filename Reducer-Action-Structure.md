@@ -159,3 +159,24 @@ let setYtPlayer;
 let setCurrentTime;
 
 ```
+
+# Memo
+
+```js
+resetIDEのときは
+{
+  ...initialState,
+  fetching: {
+    ...state.fetching
+  }
+}
+
+resetPlayのときは
+{
+  ...state,
+  states: {
+    list: [],
+    updatedCount: 0
+  }
+}
+```
